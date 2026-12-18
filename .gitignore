@@ -1,0 +1,22 @@
+# 登录态与账号文件（敏感信息，严禁提交）
+.workbuddy_state.json
+.workbuddy_state.json.*
+.workbuddy_state.lock
+.workbuddy_accounts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 环境与编辑器
+.env
+.env.*
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

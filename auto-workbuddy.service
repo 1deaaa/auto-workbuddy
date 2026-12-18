@@ -1,0 +1,13 @@
+[Unit]
+Description=WorkBuddy 国内版每日签到（纯网页接口）
+Documentation=https://github.com/techysy/CreditDaddy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/auto-workbuddy
+Environment=PYTHONUNBUFFERED=1
+# 退出码 75 = 登录态失效，需要人工重新执行 login；定时器下次仍会触发。
+ExecStart=/usr/bin/python3 %h/auto-workbuddy/workbuddy_daily.py run
+TimeoutStartSec=120

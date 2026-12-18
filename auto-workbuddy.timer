@@ -1,0 +1,11 @@
+[Unit]
+Description=每天北京时间 00:01 运行 WorkBuddy 签到
+
+[Timer]
+OnCalendar=*-*-* 00:01:00 Asia/Shanghai
+AccuracySec=10s
+Persistent=true
+Unit=auto-workbuddy.service
+
+[Install]
+WantedBy=timers.target
